@@ -1,16 +1,16 @@
 # 👨🏻 Bryan Nicholas
 
-**`Engenheiro Eletricista | Data Science & Desenvolvedor Full Stack`**
+**`Engenheiro Eletricista | Data Science | Desenvolvedor Full Stack`**
 
-Sou formado em Engenharia Elétrica pela UFC e, atualmente, estou unindo minha base técnica e analítica com a paixão por análise de dados e engenharia de software.
+Sou formado em Engenharia Elétrica pela UFC e utilizo minha base técnica e analítica para impulsionar minha atuação em engenharia de software e análise de dados.
 
-Acredito que integrar a inteligência dos dados com aplicações web robustas é a chave para criar soluções tecnológicas completas e de alto impacto. Por isso, direciono meus estudos tanto para machine learning e tratamento de dados, quanto para o desenvolvimento Full Stack moderno e infraestrutura.
+Atualmente, possuo experiência prática como desenvolvedor Full Stack, focando na criação de sites e soluções digitais sob medida para pequenas empresas. Acredito que a união de aplicações web robustas com a inteligência de dados é a chave para criar tecnologias completas e de alto impacto. Por isso, sigo aprofundando meus estudos na integração de machine learning, infraestrutura e desenvolvimento moderno.
 
-📊 Atualmente explorando: 🐍Python (🐼Pandas/🔢Numpy/🧠Scikit-Learn, 🌐Django), ,📘TypeScript (⚛️React/🅰️Angular),  🐳Docker e 🤖Machine Learning.
+📊 Atualmente explorando: 🐍Python (🐼Pandas/🔢Numpy/🧠Scikit-Learn, 🌐Django), ,📘TypeScript (⚛️React/🅰️Angular),  🐳Docker, 🗄️SQL e 🤖Machine Learning.
 
-🛠️ Background técnico: Análise exploratória de dados, automação de processos, gerenciamento de banco de dados e construção de APIs (REST).
+🛠️ Background técnico:Desenvolvimento web Full Stack, construção de APIs (REST), gerenciamento de banco de dados, automação de processos e análise exploratória de dados.
 
-💡 Buscando aplicar Análise de Dados, Inteligência Artificial e Desenvolvimento Full Stack para resolver problemas complexos de mercado.
+💡 Buscando aplicar Engenharia de Software, Análise de Dados e Inteligência Artificial para resolver problemas complexos de mercado e otimizar negócios.
 
 <p align="left"> 
     <a href="https://github.com/Nicholas-UFC?tab=followers">
@@ -74,12 +74,12 @@ Acredito que integrar a inteligência dos dados com aplicações web robustas é
 
 <p align="left">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Nicholas-UFC&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    src="https://github-stats-extended.vercel.app/api?username=Nicholas-UFC&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
     width="420"
   />
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicholas-UFC&layout=compact&theme=tokyonight&locale=pt-br"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nicholas-UFC&layout=compact&theme=tokyonight&locale=pt-br"
     width="390"
   />
 </p>
