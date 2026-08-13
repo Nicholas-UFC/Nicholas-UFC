@@ -6,7 +6,7 @@ Sou formado em Engenharia Elétrica pela UFC e, atualmente, estou unindo minha b
 
 Acredito que integrar a inteligência dos dados com aplicações web robustas é a chave para criar soluções tecnológicas completas e de alto impacto. Por isso, direciono meus estudos tanto para machine learning e tratamento de dados, quanto para o desenvolvimento Full Stack moderno e infraestrutura.
 
-📊 Atualmente explorando: 🐍Python (🐼Pandas/🔢Numpy/🧠Scikit-Learn), 🌐Django, ⚛️React, 📘TypeScript, 🐳Docker e 🤖Machine Learning.
+📊 Atualmente explorando: 🐍Python (🐼Pandas/🔢Numpy/🧠Scikit-Learn, 🌐Django), ,📘TypeScript (⚛️React/🅰️Angular),  🐳Docker e 🤖Machine Learning.
 
 🛠️ Background técnico: Análise exploratória de dados, automação de processos, gerenciamento de banco de dados e construção de APIs (REST).
 
@@ -49,6 +49,8 @@ Acredito que integrar a inteligência dos dados com aplicações web robustas é
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="50" alt="React" align="middle" />
   &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="50" alt="Angular" align="middle" />
+  &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="50" alt="TypeScript" align="middle" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" width="70" alt="Pandas" align="middle" />
@@ -61,8 +63,6 @@ Acredito que integrar a inteligência dos dados com aplicações web robustas é
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="60" alt="Docker" align="middle" />
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" width="60" alt="Jupyter" align="middle" />
-  &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50" alt="Git" align="middle" />
 </p>
 
@@ -70,14 +70,16 @@ Acredito que integrar a inteligência dos dados com aplicações web robustas é
 
 ### 📊 Estatísticas
 
+### 📊 Estatísticas
+
 <p align="left">
   <img
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=Nicholas-UFC&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    src="https://github-readme-stats.vercel.app/api?username=Nicholas-UFC&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
     width="420"
   />
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Nicholas-UFC&layout=compact&theme=tokyonight&locale=pt-br"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicholas-UFC&layout=compact&theme=tokyonight&locale=pt-br"
     width="390"
   />
 </p>
