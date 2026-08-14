@@ -70,8 +70,6 @@ Atualmente, possuo experiência prática como desenvolvedor Full Stack, focando 
 
 ### 📊 Estatísticas
 
-### 📊 Estatísticas
-
 <p align="left">
   <img
     src="https://github-stats-extended.vercel.app/api?username=Nicholas-UFC&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
