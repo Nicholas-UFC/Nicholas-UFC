@@ -25,7 +25,7 @@ Atualmente, possuo experiência prática como desenvolvedor Full Stack, focando 
          title="Total de estrelas" 
          src="https://img.shields.io/github/stars/Nicholas-UFC?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"/>
     </a>
-    <a href="https://www.linkedin.com/in/bryan-nicholas-75a997190/" target="_blank">
+    <a href="https://www.linkedin.com/in/bryan-nicholas-ufc/" target="_blank">
         <img 
         src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" 
         alt="LinkedIn"
